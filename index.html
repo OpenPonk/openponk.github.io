@@ -1,46 +1,56 @@
 <!DOCTYPE html>
-<html class="writer-html4" lang="en">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>OpenPonk modeling platform</title>
+    <meta name="description" content="OpenPonk is an open-source metamodeling platform and modeling workbench implemented in Pharo, supporting UML, OntoUML, BORM, BPMN, Petri Nets, FSM, Markov chains, ERD, and DEMO.">
+    <link rel="canonical" href="https://openponk.org/">
+    <meta property="og:title" content="OpenPonk modeling platform">
+    <meta property="og:description" content="Open-source metamodeling platform and modeling workbench implemented in Pharo, supporting UML, OntoUML, BORM, BPMN, Petri Nets, FSM, Markov chains, ERD, and DEMO.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openponk.org/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
     <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
     <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
     <link href="/site.webmanifest" rel="manifest">
     <link color="#0063a8" href="/safari-pinned-tab.svg" rel="mask-icon">
     <meta content="#0063a8" name="msapplication-TileColor">
-    <meta content="#ffffff" name="theme-color">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G2RV89VHLD"></script>
+    <meta content="#2980b9" name="theme-color">
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-G2RV89VHLD');
+      (function () {
+        var t;
+        try { t = localStorage.getItem("openponk-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
     </script>
-    <link href="lib/theme/theme.css" rel="stylesheet" type="text/css"/>
-    <link href="lib/pygments.css" rel="stylesheet" type="text/css"/>
-    <!--[if lt IE 9]>
-    <script src="lib/js/html5shiv.min.js"></script>
-    <![endif]-->
-    <script src="lib/jquery-3.6.0.slim.min.js" type="text/javascript"></script>
-    <script src="lib/theme/theme.js" type="text/javascript"></script>
+    <link href="lib/style.css" rel="stylesheet" type="text/css"/>
+    <script defer src="lib/site.js"></script>
   </head>
   <body class="wy-body-for-nav">
     <div class="wy-grid-for-nav">
-      <nav class="wy-nav-side" data-toggle="wy-nav-shift">
+      <div class="wy-body-mask" aria-hidden="true"></div>
+      <nav class="wy-nav-side" aria-label="Main navigation">
         <div class="wy-side-scroll">
           <div class="wy-side-nav-search">
-            <a alt="Documentation Home" class="icon icon-home" href="#"> OpenPonk modeling platform</a>
+            <a class="brand-link" href="#">
+              <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg>
+              <span>OpenPonk</span>
+            </a>
+            <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+              <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+              <svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+            </button>
           </div>
-          <div aria-label="main navigation" class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation">
-            <!-- Local TOC -->
+          <div class="wy-menu wy-menu-vertical">
             <div class="local-toc">
               <ul>
-                <li>
-                  <a class="reference internal" href="#">OpenPonk modeling platform</a>
+                <li class="current">
+                  <a class="reference internal" href="#">Overview</a>
                   <ul>
                     <li><a class="reference internal" href="#workshop-paper">Workshop Paper</a></li>
                     <li><a class="reference internal" href="#showcase">Showcase</a></li>
@@ -57,30 +67,31 @@
           </div>
         </div>
       </nav>
-      <section class="wy-nav-content-wrap" data-toggle="wy-nav-shift">
-        <nav aria-label="top navigation" class="wy-nav-top">
-          <i class="fa fa-bars" data-toggle="wy-nav-top"></i>
-          <a href="#">OpenPonk modeling platform</a>
-        </nav>
+      <div class="wy-nav-content-wrap">
+        <header class="wy-nav-top" aria-label="Mobile navigation">
+          <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <a class="brand-title" href="#">OpenPonk</a>
+          <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+            <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+            <svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+          </button>
+        </header>
         <div class="wy-nav-content">
           <div class="rst-content">
-            <div aria-label="breadcrumbs navigation" role="navigation">
-              <ul class="wy-breadcrumbs">
-                <li><a class="icon icon-home" href="#"></a> &raquo;</li>
-                <li>OpenPonk modeling platform</li>
-              </ul>
-              <hr/>
-            </div>
-            <div class="document" itemscope="itemscope" itemtype="http://schema.org/Article" role="main">
+            <main class="document" itemscope="itemscope" itemtype="https://schema.org/Article">
               <div itemprop="articleBody">
                 <div class="section" id="openponk-modeling-platform">
-                  <h1>OpenPonk modeling platform<a class="headerlink" href="#openponk-modeling-platform"
-                    title="Permalink to this headline">¶</a></h1>
+                  <h1 class="op-logo">
+                    <span class="sr-only">OpenPonk modeling platform</span>
+                    <img class="logo-light" alt="" aria-hidden="true" src="images/op-logo.svg" width="425" height="147"/>
+                    <img class="logo-dark" alt="" aria-hidden="true" src="images/op-logo-dark.svg" width="425" height="147"/>
+                  </h1>
                   <div class="figure">
-                    <img alt="OpenPonk Modeling Platform" src="images/op-logo.svg" style="margin: 16px 0;"/>
-                  </div>
-                  <div class="figure">
-                    <img alt="images/license.svg" src="images/license.svg"/>
+                    <a href="https://github.com/OpenPonk/openponk/blob/master/LICENSE" target="_blank" rel="noopener">
+                      <img alt="MIT License" src="images/license.svg" width="126" height="20"/>
+                    </a>
                   </div>
                   <p>OpenPonk is a metamodeling platform and a modeling workbench implemented in the dynamic
                     environment <a class="reference external" href="https://pharo.org">Pharo</a> aimed at
@@ -102,8 +113,23 @@
                     <p>Showcase video for <a class="reference external"
                       href="https://esug.org/2016-Conference/conf2016.html">ESUG 2016 conference</a>
                     </p>
-                    <iframe allowfullscreen frameborder="0" height="315"
-                      src="https://www.youtube.com/embed/_gQgXdJyr-0" width="560"></iframe>
+                    <div class="video-embed">
+                      <img class="video-facade-bg" src="images/showcase-preview.jpg" alt="" aria-hidden="true" width="1024" height="576" loading="lazy"/>
+                      <button type="button" class="video-facade"
+                        data-video-id="_gQgXdJyr-0"
+                        data-video-title="OpenPonk Showcase Video (ESUG 2016)">
+                        <span class="video-facade-play" aria-hidden="true">
+                          <svg class="svg-icon" viewBox="0 0 24 24" style="width: 28px; height: 28px;"><path d="M8 5v14l11-7z"/></svg>
+                        </span>
+                        <span class="video-facade-title">Play OpenPonk Showcase (ESUG 2016)</span>
+                        <span class="video-facade-note">Click to load embedded video from YouTube (youtube-nocookie.com)</span>
+                      </button>
+                    </div>
+                    <noscript>
+                      <p class="video-noscript">
+                        <a href="https://www.youtube.com/watch?v=_gQgXdJyr-0" target="_blank" rel="noopener">Watch OpenPonk Showcase on YouTube</a>
+                      </p>
+                    </noscript>
                   </div>
                 </div>
                 <div class="section" id="download">
@@ -113,160 +139,156 @@
                     release on GitHub with binaries and sources for Windows, Linux, and macOS (64-bit
                     only). More on platform support is in the README.txt file in the zip archive.
                   </p>
-                  <table border="1" class="docutils" id="id2">
-                    <colgroup>
-                      <col width="25%"/>
-                      <col width="25%"/>
-                      <col width="25%"/>
-                      <col width="25%"/>
-                    </colgroup>
-                    <thead valign="bottom">
-                      <tr>
-                        <th class="head">Plugin(s) build</th>
-                        <th class="head">Latest release (version)</th>
-                        <th class="head">Nightly build</th>
-                        <th class="head">Issue tracker</th>
-                      </tr>
-                    </thead>
-                    <tbody valign="top">
-                      <tr>
-                        <td><strong>All plugins</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/plugins/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/plugins/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external" href="https://github.com/OpenPonk/openponk/issues"
-                          target="_blank">Issue tracker</a></td>
-                      </tr>
-                      <tr>
-                        <td><strong>UML CD + OntoUML</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/class-editor/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/class-editor/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/class-editor/issues" target="_blank">Issue
-                          tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>BORM ORD</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/borm-editor/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/borm-editor/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/borm-editor/issues" target="_blank">Issue
-                          tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>FSM</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/fsm-editor/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/fsm-editor/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/fsm-editor/issues" target="_blank">Issue
-                          tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>Petri Nets</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/petrinets/releases/latest" target="_blank">Latest
-                          release</a>
-                        </td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/petrinets/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/petrinets/issues" target="_blank">Issue
-                          tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>BPMN</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/BPMN/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/BPMN/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/BPMN/issues" target="_blank">Issue
-                          tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>Markov chains</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/markov-chains/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/markov-chains/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/markov-chains/issues" target="_blank">Issue
-                          tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>ERD</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/ERD/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/ERD/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/ERD/issues" target="_blank">Issue tracker</a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td><strong>DEMO</strong></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/DEMO/releases/latest"
-                          target="_blank">Latest release</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/DEMO/releases/tag/nightly"
-                          target="_blank">Nightly build</a></td>
-                        <td><a class="reference external"
-                          href="https://github.com/OpenPonk/DEMO/issues" target="_blank">Issue tracker</a>
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
+                  <div class="wy-table-responsive">
+                    <table class="docutils" id="id2">
+                      <thead>
+                        <tr>
+                          <th class="head">Plugin(s) build</th>
+                          <th class="head">Latest release (version)</th>
+                          <th class="head">Nightly build</th>
+                          <th class="head">Issue tracker</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>All plugins</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/plugins/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/plugins/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external" href="https://github.com/OpenPonk/openponk/issues"
+                            target="_blank" rel="noopener">Issue tracker</a></td>
+                        </tr>
+                        <tr>
+                          <td><strong>UML CD + OntoUML</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/class-editor/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/class-editor/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/class-editor/issues" target="_blank" rel="noopener">Issue
+                            tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>BORM ORD</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/borm-editor/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/borm-editor/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/borm-editor/issues" target="_blank" rel="noopener">Issue
+                            tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>FSM</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/fsm-editor/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/fsm-editor/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/fsm-editor/issues" target="_blank" rel="noopener">Issue
+                            tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>Petri Nets</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/petrinets/releases/latest" target="_blank" rel="noopener">Latest
+                            release</a>
+                          </td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/petrinets/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/petrinets/issues" target="_blank" rel="noopener">Issue
+                            tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>BPMN</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/BPMN/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/BPMN/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/BPMN/issues" target="_blank" rel="noopener">Issue
+                            tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>Markov chains</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/markov-chains/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/markov-chains/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/markov-chains/issues" target="_blank" rel="noopener">Issue
+                            tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>ERD</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/ERD/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/ERD/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/ERD/issues" target="_blank" rel="noopener">Issue tracker</a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td><strong>DEMO</strong></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/DEMO/releases/latest"
+                            target="_blank" rel="noopener">Latest release</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/DEMO/releases/tag/nightly"
+                            target="_blank" rel="noopener">Nightly build</a></td>
+                          <td><a class="reference external"
+                            href="https://github.com/OpenPonk/DEMO/issues" target="_blank" rel="noopener">Issue tracker</a>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
                   <ul class="simple">
                     <li>All plugins – All plugins with all notations together</li>
-                    <li>UML Class Diagrams with OMG UML 2.5 metamodel and XMI support</li>
+                    <li>UML Class Diagrams – OMG UML 2.5 metamodel and XMI support</li>
                     <li><a class="reference external" href="https://ccmi.fit.cvut.cz/methodologies/ontouml/"
-                      target="_blank">OntoUML</a> - Ontologically focused profile for UML</li>
-                    <li>BORM ORD — <a class="reference external"
-                      href="https://ccmi.fit.cvut.cz/methodologies/borm/" target="_blank">Business
+                      target="_blank" rel="noopener">OntoUML</a> – Ontologically focused profile for UML</li>
+                    <li>BORM ORD – <a class="reference external"
+                      href="https://ccmi.fit.cvut.cz/methodologies/borm/" target="_blank" rel="noopener">Business
                       Objects Relation Modeling</a> Object-Relation Diagrams
                     </li>
-                    <li>FSM - Finite State Machines</li>
-                    <li>Petri nets - Place/Transition Petri nets with arc weights</li>
-                    <li>BPMN - Business Process Model and Notation</li>
-                    <li>Markov chains - Notation describing Markov processes</li>
-                    <li>ERD - Entity-Relationship diagrams</li>
-                    <li>DEMO - <a class="reference external"
-                      href="https://ee-institute.org/demo/" target="_blank">Design &amp; Engineering Methodology for Organizations</a></li>
+                    <li>FSM – Finite State Machines</li>
+                    <li>Petri nets – Place/Transition Petri nets with arc weights</li>
+                    <li>BPMN – Business Process Model and Notation</li>
+                    <li>Markov chains – Notation describing Markov processes</li>
+                    <li>ERD – Entity-Relationship diagrams</li>
+                    <li>DEMO – <a class="reference external"
+                      href="https://ee-institute.org/demo/" target="_blank" rel="noopener">Design &amp; Engineering Methodology for Organizations</a></li>
                   </ul>
                 </div>
                 <div class="section" id="opening">
                   <h1>Requirements and Opening<a class="headerlink" href="#opening" title="Permalink to this headline">¶</a>
                   </h1>
-                  <p>OpenPonk is a portable desktop application for Windows, Linux, and macOS (64-bit) based on the Pharo platform. 32-bit versions of any OS are not supported. Platform-specific opening instructions are included in the <code>README.txt</code> file inside each downloadable zip archive; the common user guide (projects/models/diagrams, saving, drag snapping, and keyboard shortcuts) can also be read online in <a class="reference external" href="https://github.com/OpenPonk/ci-scripts/blob/master/.github/scripts/readmecommon.txt" target="_blank"><code>readmecommon.txt</code></a>.
+                  <p>OpenPonk is a portable desktop application for Windows, Linux, and macOS (64-bit) based on the Pharo platform. 32-bit versions of any OS are not supported. Platform-specific opening instructions are included in the <code>README.txt</code> file inside each downloadable zip archive; the common user guide (projects/models/diagrams, saving, drag snapping, and keyboard shortcuts) can also be read online in <a class="reference external" href="https://github.com/OpenPonk/ci-scripts/blob/master/.github/scripts/readmecommon.txt" target="_blank" rel="noopener"><code>readmecommon.txt</code></a>.
                   </p>
                   <p>Once launched, clicking on the inner desktop will show a menu containing entries for
                     OpenPonk. The same options are available in the top bar on large enough displays.
@@ -280,13 +302,10 @@
                   </p>
                   <div class="highlight-smalltalk notranslate">
                     <div class="highlight">
-                      <pre><span></span><span class="nc">Metacello</span> <span
-                        class="nb">new</span>
+                      <pre><span class="nc">Metacello</span> <span class="nb">new</span>
      <span class="nf">baseline:</span> <span class="s">&#39;OpenPonkPlugins&#39;</span><span class="p">;</span>
-     <span class="nf">repository:</span> <span class="s">&#39;github://openponk/plugins&#39;</span><span
-                        class="p">;</span>
-     <span class="nf">load:</span> <span class="s">&#39;all&#39;</span>
-</pre>
+     <span class="nf">repository:</span> <span class="s">&#39;github://openponk/plugins&#39;</span><span class="p">;</span>
+     <span class="nf">load:</span> <span class="s">&#39;all&#39;</span></pre>
                     </div>
                   </div>
                   <p>Just beware that this is the master/main branch and might be unstable. For downloading a specific version, add the version to the repository path. For
@@ -294,18 +313,14 @@
                   </p>
                   <div class="highlight-smalltalk notranslate">
                     <div class="highlight">
-                      <pre><span></span><span class="nc">Metacello</span> <span
-                        class="nb">new</span>
+                      <pre><span class="nc">Metacello</span> <span class="nb">new</span>
      <span class="nf">baseline:</span> <span class="s">&#39;OpenPonkPlugins&#39;</span><span class="p">;</span>
-     <span class="nf">repository:</span> <span
-                        class="s">&#39;github://openponk/plugins:v5.x&#39;</span><span
-                        class="p">;</span>
-     <span class="nf">load:</span> <span class="s">&#39;all&#39;</span>
-</pre>
+     <span class="nf">repository:</span> <span class="s">&#39;github://openponk/plugins:v6.x&#39;</span><span class="p">;</span>
+     <span class="nf">load:</span> <span class="s">&#39;all&#39;</span></pre>
                     </div>
                   </div>
                   <ul>
-                    <li>OpenPonk version 5 and master branch can be loaded in Pharo 14</li>
+                    <li>OpenPonk versions 6, 5, and master branch can be loaded in Pharo 14</li>
                     <li>OpenPonk version 4 can be loaded in Pharo 12</li>
                     <li>legacy-roassal2 might be loadable in Pharo 10</li>
                     <li>OpenPonk version 3 might be loadable in Pharo 9</li>
@@ -314,7 +329,7 @@
                   </ul>
                   <p><strong>Developer &amp; Architecture Documentation:</strong>
                     For contributors and researchers, the platform architecture overview and complete repository/package catalog are maintained in
-                    <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/profile/README.md" target="_blank">OpenPonk/.github</a>.
+                    <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/profile/README.md" target="_blank" rel="noopener">OpenPonk/.github</a>.
                   </p>
                 </div>
                 <div class="section" id="contact">
@@ -322,33 +337,35 @@
                   </h1>
                   <p><strong>Bug reports and feature requests:</strong></p>
                   <p>To report a bug or request a feature related to a specific kind of model/notation, use that notation's corresponding issue tracker linked in <a class="reference" href="#download">the download table above</a>. For general OpenPonk issues, use the
-                    <a class="reference external" target="_blank" href="https://github.com/OpenPonk/openponk/issues">OpenPonk core repository</a>. If you are not sure whether it is related to the
+                    <a class="reference external" target="_blank" rel="noopener" href="https://github.com/OpenPonk/openponk/issues">OpenPonk core repository</a>. If you are not sure whether it is related to the
                     model/notation implementation or OpenPonk core itself, use the model/notation issue tracker and we will move it if necessary.
                   </p>
                   <p><strong>Centre For Conceptual Modeling and Implementation (CCMi):</strong> <a
-                    class="reference external" href="https://ccmi.fit.cvut.cz" target="_blank">https://ccmi.fit.cvut.cz</a>
+                    class="reference external" href="https://ccmi.fit.cvut.cz" target="_blank" rel="noopener">https://ccmi.fit.cvut.cz</a>
                   </p>
                   <p><strong>Contact:</strong> <a class="reference external"
-                    href="mailto:robert.pergl@fit.cvut.cz"
-                    target="_blank">robert.pergl@fit.cvut.cz</a>
+                    href="mailto:robert.pergl@fit.cvut.cz">robert.pergl@fit.cvut.cz</a>
                   </p>
                   <p><strong>GitHub:</strong> <a class="reference external" href="https://github.com/openponk"
-                    target="_blank">https://github.com/openponk</a></p>
+                    target="_blank" rel="noopener">https://github.com/openponk</a></p>
                 </div>
                 <div class="section" id="sponsors">
                   <h1>Sponsors<a class="headerlink" href="#sponsors" title="Permalink to this headline">¶</a>
                   </h1>
                   <div class="figure" id="sponsor-fit">
-                    <a class="reference external image-reference" href="https://fit.cvut.cz"
-                      target="_blank"><img alt="FIT CTU logo" height="100"
-                      style="height: 100px !important; width: auto; margin-bottom: 8px;"
-                      src="https://fit.cvut.cz/static/images/fit-cvut-logo-en.svg"/></a>
-                    <p class="caption"><span class="caption-text">This software was developed with the support of the <strong>Faculty of Information Technology, Czech Technical University in Prague</strong>. For more information, visit <a class="reference external" href="https://fit.cvut.cz" target="_blank">fit.cvut.cz</a>.</span></p>
+                    <span class="sponsor-logo-wrap">
+                      <a class="reference external image-reference" href="https://fit.cvut.cz"
+                        target="_blank" rel="noopener"><img alt="FIT CTU logo" class="sponsor-fit-img" height="100"
+                        src="https://fit.cvut.cz/static/images/fit-cvut-logo-en.svg"/></a>
+                    </span>
+                    <p class="caption"><span class="caption-text">This software was developed with the support of the <strong>Faculty of Information Technology, Czech Technical University in Prague</strong>. For more information, visit <a class="reference external" href="https://fit.cvut.cz" target="_blank" rel="noopener">fit.cvut.cz</a>.</span></p>
                   </div>
                   <div class="figure" id="id3">
-                    <a class="reference external image-reference" href="https://www.elixir-czech.cz/"
-                      target="_blank"><img alt="images/elixir-cz-logo.png"
-                      src="images/elixir-cz-logo.png"/></a>
+                    <span class="sponsor-logo-wrap">
+                      <a class="reference external image-reference" href="https://www.elixir-czech.cz/"
+                        target="_blank" rel="noopener"><img alt="ELIXIR Czech Republic logo"
+                        src="images/elixir-cz-logo.png" width="147" height="107"/></a>
+                    </span>
                     <p class="caption"><span
                       class="caption-text">OpenPonk is a registered Elixir CZ tool</span></p>
                   </div>
@@ -359,14 +376,16 @@
                 </div>
                 <div class="section" id="past-sponsors">
                   <h1>Past Sponsors<a class="headerlink" href="#past-sponsors"
-                    target="_blank" title="Permalink to this headline">¶</a></h1>
+                    title="Permalink to this headline">¶</a></h1>
                   <div class="figure">
-                    <a class="reference external image-reference" href="https://www.formetis.nl/"
-                      target="_blank"><img alt="images/formetis-logo.jpg" src="images/formetis-logo.jpg"/></a>
+                    <span class="sponsor-logo-wrap">
+                      <a class="reference external image-reference" href="https://www.formetis.nl/"
+                        target="_blank" rel="noopener"><img alt="ForMetis logo" src="images/formetis-logo.jpg" width="570" height="100"/></a>
+                    </span>
                   </div>
                 </div>
               </div>
-            </div>
+            </main>
             <footer>
               <hr/>
               <div role="contentinfo">
@@ -374,18 +393,28 @@
                   &copy; 2014&ndash;present Faculty of Information Technology, Czech Technical University in Prague
                 </p>
               </div>
-              Theme based on
-              <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank">sphinx_rtd_theme</a>
-              by <a href="https://readthedocs.org" target="_blank">Read the Docs</a>.
+              <p>
+                Theme based on
+                <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank" rel="noopener">sphinx_rtd_theme</a>
+                by <a href="https://readthedocs.org" target="_blank" rel="noopener">Read the Docs</a>.
+                <span class="footer-analytics-sep" aria-hidden="true">&middot;</span>
+                <button type="button" id="analytics-settings-btn" class="footer-link-btn">Analytics settings</button>
+              </p>
             </footer>
           </div>
         </div>
-      </section>
+      </div>
     </div>
-    <script type="text/javascript">
-      jQuery(function () {
-          SphinxRtdTheme.Navigation.enable(true);
-      });
-    </script>
+    <div id="analytics-consent" class="consent-bar" role="region" aria-label="Analytics consent" hidden>
+      <div class="consent-inner">
+        <p class="consent-text">
+          We use Google Analytics to measure anonymous usage statistics for academic reporting (ELIXIR CZ). No tracking is loaded unless you accept.
+        </p>
+        <div class="consent-actions">
+          <button type="button" id="consent-accept" class="consent-btn consent-btn-accept">Accept</button>
+          <button type="button" id="consent-decline" class="consent-btn consent-btn-decline">Decline</button>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

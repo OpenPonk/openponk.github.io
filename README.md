@@ -10,4 +10,4 @@ Static website for the [OpenPonk](https://openponk.org) modeling platform, publi
 
 ## Licensing & Third-Party Assets
 
-Website HTML and OpenPonk content are licensed under the [MIT License](./LICENSE). Third-party libraries (`lib/theme` based on `sphinx_rtd_theme`, `lib/jquery-*`) and partner/sponsor logos in `images/` remain subject to their respective licenses and trademarks.
+Website HTML, CSS, JavaScript, and OpenPonk content are licensed under the [MIT License](./LICENSE). Partner and sponsor logos in `images/` remain subject to their respective licenses and trademarks.
