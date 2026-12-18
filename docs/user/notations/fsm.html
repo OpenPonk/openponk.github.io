@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>FSM Diagram — OpenPonk User Guide</title>
+    <meta name="description" content="Finite state machines with interactive input simulation and GraphML export/import.">
+    <link rel="canonical" href="https://openponk.org/docs/user/notations/fsm.html">
+    <meta property="og:title" content="FSM Diagram — OpenPonk User Guide">
+    <meta property="og:description" content="Finite state machines with interactive input simulation and GraphML export/import.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://openponk.org/docs/user/notations/fsm.html">
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+    <link href="../../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+    <link href="../../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+    <link href="../../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+    <meta content="#2980b9" name="theme-color">
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("openponk-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <link href="../../../lib/style.css" rel="stylesheet" type="text/css">
+    <link href="../../../lib/docs.css" rel="stylesheet" type="text/css">
+    <script defer src="../../../lib/site.js"></script>
+    <script defer src="../search-index.js"></script>
+    <script defer src="../../../lib/docs-search.js"></script>
+  </head>
+  <body class="wy-body-for-nav docs-page">
+    <div class="wy-grid-for-nav">
+      <div class="wy-body-mask" aria-hidden="true"></div>
+      <nav class="wy-nav-side" aria-label="User Guide navigation">
+        <div class="wy-side-scroll">
+          <div class="wy-side-nav-search wy-side-nav-search-docs">
+            <div class="wy-side-brand-row">
+              <a class="brand-link" href="../../../index.html">
+                <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg>
+                <span>OpenPonk</span>
+              </a>
+              <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+                <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+              </button>
+            </div>
+            <div class="docs-search" role="search">
+              <label class="sr-only" for="docs-search-input">Search user guide</label>
+              <input id="docs-search-input" class="docs-search-input" type="search" placeholder="Search docs…" autocomplete="off" data-docs-root="../">
+              <div id="docs-search-results" class="docs-search-results" hidden></div>
+            </div>
+          </div>
+          <div class="wy-menu wy-menu-vertical" data-toc-mode="static">
+            <p class="caption"><span class="caption-text">User Guide</span></p>
+<ul>
+<li><a class="reference internal" href="../index.html">Getting Started</a></li>
+<li><a class="reference internal" href="../projects-models-diagrams.html">Projects, Models, and Diagrams</a></li>
+<li><a class="reference internal" href="../saving-and-exporting.html">Saving and Exporting</a></li>
+<li><a class="reference internal" href="../working-with-diagrams.html">Working with Diagrams</a></li>
+<li><a class="reference internal" href="../shortcuts.html">Keyboard and Mouse Shortcuts</a></li>
+<li><a class="reference internal" href="../settings.html">Settings and Appearance</a></li>
+<li><a class="reference internal" href="../troubleshooting.html">Troubleshooting</a></li>
+<li class="current"><a class="reference internal" href="index.html">Modeling Notations</a>
+<ul>
+<li><a class="reference internal" href="uml-class.html">UML Class Editor</a></li>
+<li><a class="reference internal" href="ontouml.html">OntoUML UFO-A</a></li>
+<li><a class="reference internal" href="bpmn.html">BPMN</a></li>
+<li><a class="reference internal" href="borm.html">Borm OR Diagram</a></li>
+<li><a class="reference internal" href="erd.html">ER Diagram</a></li>
+<li><a class="reference internal" href="demo.html">DEMO Diagram</a></li>
+<li><a class="reference internal" href="petri-nets.html">Petri Net</a></li>
+<li class="current"><a class="reference internal" href="fsm.html" aria-current="page">FSM Diagram</a>
+<ul class="page-toc">
+<li><a class="reference internal" href="#palette-properties-and-quick-create-adornments">Palette, Properties, and Quick-Create Adornments</a></li>
+<li><a class="reference internal" href="#notation-specific-tools-and-workflows">Notation-Specific Tools and Workflows</a></li>
+<li><a class="reference internal" href="#built-in-examples">Built-In Examples</a></li>
+</ul></li>
+<li><a class="reference internal" href="markov-chains.html">MC Diagram</a></li>
+</ul></li>
+</ul>
+<p class="caption"><span class="caption-text">More</span></p>
+<ul>
+<li><a class="reference internal" href="../../../index.html">OpenPonk Home</a></li>
+<li><a class="reference internal" href="../../../docs/dev/index.html">Developer Docs</a></li>
+<li><a class="reference internal" href="../../../index.html#download">Download</a></li>
+</ul>
+          </div>
+        </div>
+      </nav>
+      <div class="wy-nav-content-wrap">
+        <header class="wy-nav-top" aria-label="Mobile navigation">
+          <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <a class="brand-title" href="../../../index.html">OpenPonk Docs</a>
+          <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+            <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+          </button>
+        </header>
+        <div class="wy-nav-content">
+          <div class="rst-content">
+            <nav class="docs-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">OpenPonk</a></li><li><a href="../index.html">User Guide</a></li><li><a href="index.html">Modeling Notations</a></li><li aria-current="page">FSM Diagram</li></ol></nav>
+            <main class="document docs-content" itemscope="itemscope" itemtype="https://schema.org/Article">
+              <div itemprop="articleBody">
+                <h1 id="fsm-diagram">FSM Diagram</h1>
+<p>The <strong>FSM Diagram</strong> (Finite State Machine) lets you model deterministic and nondeterministic automata with initial, regular, and final states, test input strings in an interactive simulator, and exchange models in GraphML format.</p>
+<figure class="doc-figure"><span class="themed-img"><img class="img-light" src="../images/notation-fsm.png" alt="FSM Diagram Decimal example" width="490" height="369" loading="lazy"><img class="img-dark" src="../images/notation-fsm-dark-canvas.png" alt="" aria-hidden="true" width="490" height="369" loading="lazy"></span></figure>
+<h2 id="palette-properties-and-quick-create-adornments">Palette, Properties, and Quick-Create Adornments<a class="headerlink" href="#palette-properties-and-quick-create-adornments" title="Permalink to this headline">¶</a></h2>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Palette Tool</th><th>Use</th><th>Key Properties</th></tr></thead>
+<tbody>
+<tr><td><strong>Initial state</strong></td><td>Starting point marker (solid black circle) pointing into the first state.</td><td>Connects to the starting state via a <strong>Transition</strong>.</td></tr>
+<tr><td><strong>State</strong></td><td>Regular automaton state (single circle).</td><td><strong>Name</strong>, <strong>Final</strong> checkbox (toggles accepting double-circle border).</td></tr>
+<tr><td><strong>Final state</strong></td><td>Accepting state (double circle).</td><td><strong>Name</strong>, <strong>Final</strong> checkbox.</td></tr>
+<tr><td><strong>Transition</strong></td><td>Directed arrow between states (including self-loops).</td><td><strong>Name</strong> (input symbol such as <code>0</code>, <code>1</code>, or comma-separated symbols like <code>a,b</code>).</td></tr>
+</tbody>
+</table></div>
+<p><strong>Quick-create adornments:</strong> Select any state to show small icon buttons beside it for quickly adding a connected transition or another state.</p>
+<h2 id="notation-specific-tools-and-workflows">Notation-Specific Tools and Workflows<a class="headerlink" href="#notation-specific-tools-and-workflows" title="Permalink to this headline">¶</a></h2>
+<ul><li><strong>Interactive Simulator:</strong><ul><li>Click <strong>Model → Open Simulator</strong> to open the <strong>Finite State Machine Simulator</strong>.</li><li>Enter an input sequence in <strong>Input:</strong> (use <strong>Separated by:</strong> for multi-character tokens; default <code>,</code>), then click <strong>Start</strong>.</li><li>Step through recognition with <strong>Next</strong>, <strong>Back</strong>, <strong>Run</strong>, <strong>Stop</strong>, and <strong>Reset</strong>. Active states and transitions highlight live on the diagram, and the terminal bar shows which tokens have been consumed.</li></ul></li><li><strong>GraphML Export and Import:</strong><ul><li>Click <strong>Model → Export as GraphML...</strong> to save the automaton to a <code>.graphml</code> (or <code>.xml</code>) file.</li><li>Click <strong>Model → Import from GraphML...</strong> to import an FSM from GraphML into the active editor; OpenPonk refreshes the <strong>Project Tree</strong>, displays all imported elements, and applies the default layout.</li></ul></li></ul>
+<p>For general editing, layouts, and PNG/SVG/PDF export, see <a class="reference internal" href="../working-with-diagrams.html">Working with Diagrams</a> and <a class="reference internal" href="../saving-and-exporting.html">Saving and Exporting</a>.</p>
+<h2 id="built-in-examples">Built-In Examples<a class="headerlink" href="#built-in-examples" title="Permalink to this headline">¶</a></h2>
+<p>Open an example directly inside OpenPonk, or select <strong>FSM Diagram</strong> under <strong>Quick Start</strong> in <strong>OpenPonk Project Browser</strong>:</p>
+<ul><li><span class="op-app-action" title="Available in OpenPonk: Quick Start → Divisibility">Open Divisibility</span> — Recognizes binary numbers divisible by 3 (<code>%3=0</code>, <code>%3=1</code>, <code>%3=2</code>).</li><li><span class="op-app-action" title="Available in OpenPonk: Quick Start → Decimal">Open Decimal</span> — Recognizes signed decimal numbers with optional fractional digits.</li></ul>
+              </div>
+            </main>
+            <nav class="docs-pager" aria-label="Page navigation"><a class="pager-link pager-prev" href="petri-nets.html" rel="prev">← Petri Net</a><a class="pager-link pager-next" href="markov-chains.html" rel="next">MC Diagram →</a></nav>
+            <footer>
+              <hr>
+              <div role="contentinfo">
+                <p>&copy; 2014&ndash;present Faculty of Information Technology, Czech Technical University in Prague</p>
+              </div>
+              <p>
+                Theme based on <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank" rel="noopener">sphinx_rtd_theme</a> by <a href="https://readthedocs.org" target="_blank" rel="noopener">Read the Docs</a>.
+                <span class="footer-analytics-sep" aria-hidden="true">&middot;</span>
+                <button type="button" id="analytics-settings-btn" class="footer-link-btn">Analytics settings</button>
+              </p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="analytics-consent" class="consent-bar" role="region" aria-label="Analytics consent" hidden>
+      <div class="consent-inner">
+        <p class="consent-text">
+          We use Google Analytics to measure anonymous usage statistics for academic reporting (ELIXIR CZ). No tracking is loaded unless you accept.
+        </p>
+        <div class="consent-actions">
+          <button type="button" id="consent-accept" class="consent-btn consent-btn-accept">Accept</button>
+          <button type="button" id="consent-decline" class="consent-btn consent-btn-decline">Decline</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

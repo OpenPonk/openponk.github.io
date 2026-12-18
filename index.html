@@ -48,6 +48,7 @@
           </div>
           <div class="wy-menu wy-menu-vertical">
             <div class="local-toc">
+              <p class="caption"><span class="caption-text">Home</span></p>
               <ul>
                 <li class="current">
                   <a class="reference internal" href="#">Overview</a>
@@ -62,6 +63,12 @@
                 <li><a class="reference internal" href="#contact">Contact</a></li>
                 <li><a class="reference internal" href="#sponsors">Sponsors</a></li>
                 <li><a class="reference internal" href="#past-sponsors">Past Sponsors</a></li>
+              </ul>
+              <p class="caption"><span class="caption-text">Documentation</span></p>
+              <ul>
+                <li><a class="reference internal" href="docs/user/index.html">User Guide</a></li>
+                <li><a class="reference internal" href="docs/user/notations/index.html">Modeling Notations</a></li>
+                <li><a class="reference internal" href="docs/dev/index.html">Developer Docs</a></li>
               </ul>
             </div>
           </div>
@@ -98,6 +105,13 @@
                     supporting activities surrounding software and business engineering such as modeling,
                     execution, simulation, source code generation, etc.
                   </p>
+                  <p>
+                    <a class="reference internal" href="#download"><strong>Download OpenPonk</strong></a>
+                    &middot;
+                    <a class="reference internal" href="docs/user/index.html"><strong>Read the User Guide</strong></a>
+                    &middot;
+                    <a class="reference internal" href="docs/dev/index.html">Developer Documentation</a>
+                  </p>
                   <div class="section" id="workshop-paper">
                     <h2>Workshop Paper<a class="headerlink" href="#workshop-paper"
                       title="Permalink to this headline">¶</a></h2>
@@ -110,8 +124,15 @@
                   <div class="section" id="showcase">
                     <h2>Showcase<a class="headerlink" href="#showcase"
                       title="Permalink to this headline">¶</a></h2>
-                    <p>Showcase video for <a class="reference external"
-                      href="https://esug.org/2016-Conference/conf2016.html">ESUG 2016 conference</a>
+                    <div class="figure showcase-figure">
+                      <span class="themed-img">
+                        <img class="img-light" src="docs/user/images/workbench-overview.png" alt="OpenPonk workbench showing toolbar, project tree, diagrams list, palette, canvas, and properties" width="940" height="540" loading="lazy"/>
+                        <img class="img-dark" src="docs/user/images/workbench-overview-dark.png" alt="" aria-hidden="true" width="940" height="540" loading="lazy"/>
+                      </span>
+                      <p class="caption"><span class="caption-text">The OpenPonk workbench (see <a class="reference internal" href="docs/user/index.html#main-workbench-areas">Main Workbench Areas</a> and <a class="reference internal" href="docs/user/notations/index.html">Modeling Notations</a> for details and examples).</span></p>
+                    </div>
+                    <p>Earlier showcase video from the <a class="reference external"
+                      href="https://esug.org/2016-Conference/conf2016.html">ESUG 2016 conference</a>:
                     </p>
                     <div class="video-embed">
                       <img class="video-facade-bg" src="images/showcase-preview.jpg" alt="" aria-hidden="true" width="1024" height="576" loading="lazy"/>
@@ -269,29 +290,30 @@
                   </div>
                   <ul class="simple">
                     <li>All plugins – All plugins with all notations together</li>
-                    <li>UML Class Diagrams – OMG UML 2.5 metamodel and XMI support</li>
-                    <li><a class="reference external" href="https://ccmi.fit.cvut.cz/methodologies/ontouml/"
-                      target="_blank" rel="noopener">OntoUML</a> – Ontologically focused profile for UML</li>
-                    <li>BORM ORD – <a class="reference external"
+                    <li><a class="reference internal" href="docs/user/notations/uml-class.html">UML Class Diagrams</a> – OMG UML 2.5 metamodel and XMI support</li>
+                    <li><a class="reference internal" href="docs/user/notations/ontouml.html">OntoUML</a> – Ontologically focused profile for UML (<a class="reference external" href="https://ccmi.fit.cvut.cz/methodologies/ontouml/"
+                      target="_blank" rel="noopener">methodology</a>)</li>
+                    <li><a class="reference internal" href="docs/user/notations/borm.html">BORM ORD</a> – <a class="reference external"
                       href="https://ccmi.fit.cvut.cz/methodologies/borm/" target="_blank" rel="noopener">Business
                       Objects Relation Modeling</a> Object-Relation Diagrams
                     </li>
-                    <li>FSM – Finite State Machines</li>
-                    <li>Petri nets – Place/Transition Petri nets with arc weights</li>
-                    <li>BPMN – Business Process Model and Notation</li>
-                    <li>Markov chains – Notation describing Markov processes</li>
-                    <li>ERD – Entity-Relationship diagrams</li>
-                    <li>DEMO – <a class="reference external"
+                    <li><a class="reference internal" href="docs/user/notations/fsm.html">FSM</a> – Finite State Machines</li>
+                    <li><a class="reference internal" href="docs/user/notations/petri-nets.html">Petri nets</a> – Place/Transition Petri nets with arc weights</li>
+                    <li><a class="reference internal" href="docs/user/notations/bpmn.html">BPMN</a> – Business Process Model and Notation</li>
+                    <li><a class="reference internal" href="docs/user/notations/markov-chains.html">Markov chains</a> – Notation describing Markov processes</li>
+                    <li><a class="reference internal" href="docs/user/notations/erd.html">ERD</a> – Entity-Relationship diagrams</li>
+                    <li><a class="reference internal" href="docs/user/notations/demo.html">DEMO</a> – <a class="reference external"
                       href="https://ee-institute.org/demo/" target="_blank" rel="noopener">Design &amp; Engineering Methodology for Organizations</a></li>
                   </ul>
                 </div>
                 <div class="section" id="opening">
                   <h1>Requirements and Opening<a class="headerlink" href="#opening" title="Permalink to this headline">¶</a>
                   </h1>
-                  <p>OpenPonk is a portable desktop application for Windows, Linux, and macOS (64-bit) based on the Pharo platform. 32-bit versions of any OS are not supported. Platform-specific opening instructions are included in the <code>README.txt</code> file inside each downloadable zip archive; the common user guide (projects/models/diagrams, saving, drag snapping, and keyboard shortcuts) can also be read online in <a class="reference external" href="https://github.com/OpenPonk/ci-scripts/blob/master/.github/scripts/readmecommon.txt" target="_blank" rel="noopener"><code>readmecommon.txt</code></a>.
+                  <p>OpenPonk is a portable desktop application for Windows, Linux, and macOS (64-bit) based on the Pharo platform. 32-bit versions of any OS are not supported. Platform-specific launch and unquarantine instructions are included in the <code>README.txt</code> file inside each downloadable zip archive.
                   </p>
-                  <p>Once launched, clicking on the inner desktop will show a menu containing entries for
-                    OpenPonk. The same options are available in the top bar on large enough displays.
+                  <p>When launched with no windows open, the <strong>OpenPonk Project Browser</strong> starts automatically so you can create a new project, try a built-in example, or open an <code>.opp</code> file. You can also open it anytime by clicking <strong>OpenPonk</strong> in the top menu bar (or on the inner desktop).
+                  </p>
+                  <p>For the full manual (projects, models, diagrams, saving <code>.opp</code> files, editing, keyboard shortcuts, settings, and each notation), read the <a class="reference internal" href="docs/user/index.html">OpenPonk User Guide</a> &mdash; the same guide is also bundled offline inside OpenPonk (press <code>F1</code> or click <strong>?</strong>).
                   </p>
                 </div>
                 <div class="section" id="direct-installation">
@@ -328,7 +350,7 @@
                     <li>OpenPonk versions 1 and 0.x cannot be loaded anymore</li>
                   </ul>
                   <p><strong>Developer &amp; Architecture Documentation:</strong>
-                    For contributors and researchers, the platform architecture overview and complete repository/package catalog are maintained in
+                    For contributors and researchers, see <a class="reference internal" href="docs/dev/index.html">Developer Documentation</a>, which links to the architecture overview, repository catalog, and contributing guide in
                     <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/profile/README.md" target="_blank" rel="noopener">OpenPonk/.github</a>.
                   </p>
                 </div>

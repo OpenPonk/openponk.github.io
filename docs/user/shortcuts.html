@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Keyboard and Mouse Shortcuts — OpenPonk User Guide</title>
+    <meta name="description" content="OpenPonk User Guide: Keyboard and Mouse Shortcuts.">
+    <link rel="canonical" href="https://openponk.org/docs/user/shortcuts.html">
+    <meta property="og:title" content="Keyboard and Mouse Shortcuts — OpenPonk User Guide">
+    <meta property="og:description" content="OpenPonk User Guide: Keyboard and Mouse Shortcuts.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://openponk.org/docs/user/shortcuts.html">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link href="../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+    <link href="../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+    <link href="../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+    <meta content="#2980b9" name="theme-color">
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("openponk-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <link href="../../lib/style.css" rel="stylesheet" type="text/css">
+    <link href="../../lib/docs.css" rel="stylesheet" type="text/css">
+    <script defer src="../../lib/site.js"></script>
+    <script defer src="search-index.js"></script>
+    <script defer src="../../lib/docs-search.js"></script>
+  </head>
+  <body class="wy-body-for-nav docs-page">
+    <div class="wy-grid-for-nav">
+      <div class="wy-body-mask" aria-hidden="true"></div>
+      <nav class="wy-nav-side" aria-label="User Guide navigation">
+        <div class="wy-side-scroll">
+          <div class="wy-side-nav-search wy-side-nav-search-docs">
+            <div class="wy-side-brand-row">
+              <a class="brand-link" href="../../index.html">
+                <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg>
+                <span>OpenPonk</span>
+              </a>
+              <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+                <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+              </button>
+            </div>
+            <div class="docs-search" role="search">
+              <label class="sr-only" for="docs-search-input">Search user guide</label>
+              <input id="docs-search-input" class="docs-search-input" type="search" placeholder="Search docs…" autocomplete="off" data-docs-root="">
+              <div id="docs-search-results" class="docs-search-results" hidden></div>
+            </div>
+          </div>
+          <div class="wy-menu wy-menu-vertical" data-toc-mode="static">
+            <p class="caption"><span class="caption-text">User Guide</span></p>
+<ul>
+<li><a class="reference internal" href="index.html">Getting Started</a></li>
+<li><a class="reference internal" href="projects-models-diagrams.html">Projects, Models, and Diagrams</a></li>
+<li><a class="reference internal" href="saving-and-exporting.html">Saving and Exporting</a></li>
+<li><a class="reference internal" href="working-with-diagrams.html">Working with Diagrams</a></li>
+<li class="current"><a class="reference internal" href="shortcuts.html" aria-current="page">Keyboard and Mouse Shortcuts</a>
+<ul class="page-toc">
+<li><a class="reference internal" href="#project-and-window-shortcuts">Project and Window Shortcuts</a></li>
+<li><a class="reference internal" href="#diagram-canvas-and-element-shortcuts">Diagram Canvas and Element Shortcuts</a></li>
+<li><a class="reference internal" href="#mouse-actions-and-modifiers">Mouse Actions and Modifiers</a></li>
+<li><a class="reference internal" href="#pharo-environment-shortcuts">Pharo Environment Shortcuts</a></li>
+<li><a class="reference internal" href="#development-mode-shortcuts">Development Mode Shortcuts</a></li>
+</ul></li>
+<li><a class="reference internal" href="settings.html">Settings and Appearance</a></li>
+<li><a class="reference internal" href="troubleshooting.html">Troubleshooting</a></li>
+<li><a class="reference internal" href="notations/index.html">Modeling Notations</a>
+<ul>
+<li><a class="reference internal" href="notations/uml-class.html">UML Class Editor</a></li>
+<li><a class="reference internal" href="notations/ontouml.html">OntoUML UFO-A</a></li>
+<li><a class="reference internal" href="notations/bpmn.html">BPMN</a></li>
+<li><a class="reference internal" href="notations/borm.html">Borm OR Diagram</a></li>
+<li><a class="reference internal" href="notations/erd.html">ER Diagram</a></li>
+<li><a class="reference internal" href="notations/demo.html">DEMO Diagram</a></li>
+<li><a class="reference internal" href="notations/petri-nets.html">Petri Net</a></li>
+<li><a class="reference internal" href="notations/fsm.html">FSM Diagram</a></li>
+<li><a class="reference internal" href="notations/markov-chains.html">MC Diagram</a></li>
+</ul></li>
+</ul>
+<p class="caption"><span class="caption-text">More</span></p>
+<ul>
+<li><a class="reference internal" href="../../index.html">OpenPonk Home</a></li>
+<li><a class="reference internal" href="../../docs/dev/index.html">Developer Docs</a></li>
+<li><a class="reference internal" href="../../index.html#download">Download</a></li>
+</ul>
+          </div>
+        </div>
+      </nav>
+      <div class="wy-nav-content-wrap">
+        <header class="wy-nav-top" aria-label="Mobile navigation">
+          <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <a class="brand-title" href="../../index.html">OpenPonk Docs</a>
+          <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+            <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+          </button>
+        </header>
+        <div class="wy-nav-content">
+          <div class="rst-content">
+            <nav class="docs-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">OpenPonk</a></li><li><a href="index.html">User Guide</a></li><li aria-current="page">Keyboard and Mouse Shortcuts</li></ol></nav>
+            <main class="document docs-content" itemscope="itemscope" itemtype="https://schema.org/Article">
+              <div itemprop="articleBody">
+                <h1 id="keyboard-and-mouse-shortcuts">Keyboard and Mouse Shortcuts</h1>
+<p><strong>Platform note:</strong> On Windows and Linux, use <code>Ctrl</code>. On macOS, use <code>Cmd</code> in place of <code>Ctrl</code>.</p>
+<p><strong>Canvas focus note:</strong> Canvas shortcuts (<code>Delete</code>, <code>F2</code>, <code>Ctrl+H</code>, <code>+</code>/<code>-</code>, and arrow keys) require focus inside the diagram canvas. If a canvas shortcut does not react, left-click once on the canvas area.</p>
+<h2 id="project-and-window-shortcuts">Project and Window Shortcuts<a class="headerlink" href="#project-and-window-shortcuts" title="Permalink to this headline">¶</a></h2>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Shortcut</th><th>Action</th><th>Menu / Button</th></tr></thead>
+<tbody>
+<tr><td><code>Ctrl+S</code></td><td>Save Project (<code>.opp</code> file)</td><td><strong>Project → Save Project</strong></td></tr>
+<tr><td><code>Ctrl+Z</code></td><td>Undo last action</td><td><strong>Undo</strong></td></tr>
+<tr><td><code>Ctrl+Y</code> / <code>Ctrl+Shift+Z</code></td><td>Redo action</td><td><strong>Redo</strong></td></tr>
+<tr><td><code>F1</code></td><td>Open User Guide (active notation)</td><td><strong>OpenPonk → User Guide</strong> / <strong><code>?</code></strong></td></tr>
+<tr><td><code>Esc</code></td><td>Switch back to <strong>Select</strong> tool</td><td><strong>Select</strong> in palette</td></tr>
+</tbody>
+</table></div>
+<h2 id="diagram-canvas-and-element-shortcuts">Diagram Canvas and Element Shortcuts<a class="headerlink" href="#diagram-canvas-and-element-shortcuts" title="Permalink to this headline">¶</a></h2>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Shortcut</th><th>Action</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td><code>Delete</code></td><td>Remove from model</td><td>All diagrams (undoable)</td></tr>
+<tr><td><code>Ctrl+H</code></td><td>Hide element(s)</td><td>Current diagram only</td></tr>
+<tr><td><code>F2</code></td><td>Rename element</td><td>Focuses name in <strong>Properties</strong></td></tr>
+<tr><td><code>Arrow keys</code></td><td>Pan the canvas</td><td>Smooth scroll</td></tr>
+<tr><td><code>Shift + Arrow</code></td><td>Pan faster</td><td>4× faster scroll</td></tr>
+<tr><td><code>+</code> / <code>-</code></td><td>Zoom in / out</td><td>Main keyboard or numpad</td></tr>
+</tbody>
+</table></div>
+<h2 id="mouse-actions-and-modifiers">Mouse Actions and Modifiers<a class="headerlink" href="#mouse-actions-and-modifiers" title="Permalink to this headline">¶</a></h2>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Mouse Action</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td><code>Left-click</code></td><td>Select element (or click empty canvas to deselect)</td></tr>
+<tr><td><code>Ctrl + Left-click</code></td><td>Add or remove element from current selection</td></tr>
+<tr><td><code>Left-drag</code> (empty canvas)</td><td>Box-select (marquee) multiple elements</td></tr>
+<tr><td><code>Left-drag</code> (on element)</td><td>Move selected element(s) with drag snapping</td></tr>
+<tr><td><code>Alt + Left-drag</code></td><td>Move element(s) without drag snapping</td></tr>
+<tr><td><code>Right-drag</code></td><td>Pan (drag) the diagram canvas</td></tr>
+<tr><td><code>Mouse wheel</code></td><td>Zoom in or zoom out</td></tr>
+<tr><td><code>Right-click</code> (element)</td><td>Context menu (Rename, Hide, Remove, Colors)</td></tr>
+<tr><td><code>Right-click</code> (waypoint)</td><td>Waypoint menu (<strong>Remove point</strong>, <strong>Straighten line</strong>)</td></tr>
+</tbody>
+</table></div>
+<h2 id="pharo-environment-shortcuts">Pharo Environment Shortcuts<a class="headerlink" href="#pharo-environment-shortcuts" title="Permalink to this headline">¶</a></h2>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><code>Ctrl+Shift+S</code></td><td>Save Pharo image (<strong>Pharo → Save</strong>)</td></tr>
+<tr><td><code>Alt + .</code> / <code>Cmd + .</code></td><td>Interrupt frozen operation (main keyboard <code>.</code>, not numpad)</td></tr>
+</tbody>
+</table></div>
+<h2 id="development-mode-shortcuts">Development Mode Shortcuts<a class="headerlink" href="#development-mode-shortcuts" title="Permalink to this headline">¶</a></h2>
+<p>These shortcuts work only when <strong>Enable Development Mode</strong> is turned on in <a class="reference internal" href="settings.html">Settings and Appearance</a>:</p>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><code>Ctrl+I</code></td><td>Inspect selected element&#39;s Pharo model</td></tr>
+<tr><td><code>Ctrl+Shift+I</code></td><td>Inspect selected element&#39;s controller</td></tr>
+</tbody>
+</table></div>
+              </div>
+            </main>
+            <nav class="docs-pager" aria-label="Page navigation"><a class="pager-link pager-prev" href="working-with-diagrams.html" rel="prev">← Working with Diagrams</a><a class="pager-link pager-next" href="settings.html" rel="next">Settings and Appearance →</a></nav>
+            <footer>
+              <hr>
+              <div role="contentinfo">
+                <p>&copy; 2014&ndash;present Faculty of Information Technology, Czech Technical University in Prague</p>
+              </div>
+              <p>
+                Theme based on <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank" rel="noopener">sphinx_rtd_theme</a> by <a href="https://readthedocs.org" target="_blank" rel="noopener">Read the Docs</a>.
+                <span class="footer-analytics-sep" aria-hidden="true">&middot;</span>
+                <button type="button" id="analytics-settings-btn" class="footer-link-btn">Analytics settings</button>
+              </p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="analytics-consent" class="consent-bar" role="region" aria-label="Analytics consent" hidden>
+      <div class="consent-inner">
+        <p class="consent-text">
+          We use Google Analytics to measure anonymous usage statistics for academic reporting (ELIXIR CZ). No tracking is loaded unless you accept.
+        </p>
+        <div class="consent-actions">
+          <button type="button" id="consent-accept" class="consent-btn consent-btn-accept">Accept</button>
+          <button type="button" id="consent-decline" class="consent-btn consent-btn-decline">Decline</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

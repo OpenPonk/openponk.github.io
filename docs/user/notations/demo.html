@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>DEMO Diagram — OpenPonk User Guide</title>
+    <meta name="description" content="Organization Construction Diagrams with actors, transactions, facts banks, links, and scope of interest.">
+    <link rel="canonical" href="https://openponk.org/docs/user/notations/demo.html">
+    <meta property="og:title" content="DEMO Diagram — OpenPonk User Guide">
+    <meta property="og:description" content="Organization Construction Diagrams with actors, transactions, facts banks, links, and scope of interest.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://openponk.org/docs/user/notations/demo.html">
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+    <link href="../../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+    <link href="../../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+    <link href="../../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+    <meta content="#2980b9" name="theme-color">
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("openponk-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <link href="../../../lib/style.css" rel="stylesheet" type="text/css">
+    <link href="../../../lib/docs.css" rel="stylesheet" type="text/css">
+    <script defer src="../../../lib/site.js"></script>
+    <script defer src="../search-index.js"></script>
+    <script defer src="../../../lib/docs-search.js"></script>
+  </head>
+  <body class="wy-body-for-nav docs-page">
+    <div class="wy-grid-for-nav">
+      <div class="wy-body-mask" aria-hidden="true"></div>
+      <nav class="wy-nav-side" aria-label="User Guide navigation">
+        <div class="wy-side-scroll">
+          <div class="wy-side-nav-search wy-side-nav-search-docs">
+            <div class="wy-side-brand-row">
+              <a class="brand-link" href="../../../index.html">
+                <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg>
+                <span>OpenPonk</span>
+              </a>
+              <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+                <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+              </button>
+            </div>
+            <div class="docs-search" role="search">
+              <label class="sr-only" for="docs-search-input">Search user guide</label>
+              <input id="docs-search-input" class="docs-search-input" type="search" placeholder="Search docs…" autocomplete="off" data-docs-root="../">
+              <div id="docs-search-results" class="docs-search-results" hidden></div>
+            </div>
+          </div>
+          <div class="wy-menu wy-menu-vertical" data-toc-mode="static">
+            <p class="caption"><span class="caption-text">User Guide</span></p>
+<ul>
+<li><a class="reference internal" href="../index.html">Getting Started</a></li>
+<li><a class="reference internal" href="../projects-models-diagrams.html">Projects, Models, and Diagrams</a></li>
+<li><a class="reference internal" href="../saving-and-exporting.html">Saving and Exporting</a></li>
+<li><a class="reference internal" href="../working-with-diagrams.html">Working with Diagrams</a></li>
+<li><a class="reference internal" href="../shortcuts.html">Keyboard and Mouse Shortcuts</a></li>
+<li><a class="reference internal" href="../settings.html">Settings and Appearance</a></li>
+<li><a class="reference internal" href="../troubleshooting.html">Troubleshooting</a></li>
+<li class="current"><a class="reference internal" href="index.html">Modeling Notations</a>
+<ul>
+<li><a class="reference internal" href="uml-class.html">UML Class Editor</a></li>
+<li><a class="reference internal" href="ontouml.html">OntoUML UFO-A</a></li>
+<li><a class="reference internal" href="bpmn.html">BPMN</a></li>
+<li><a class="reference internal" href="borm.html">Borm OR Diagram</a></li>
+<li><a class="reference internal" href="erd.html">ER Diagram</a></li>
+<li class="current"><a class="reference internal" href="demo.html" aria-current="page">DEMO Diagram</a>
+<ul class="page-toc">
+<li><a class="reference internal" href="#palette-and-key-elements">Palette and Key Elements</a></li>
+<li><a class="reference internal" href="#modeling-tips">Modeling Tips</a></li>
+<li><a class="reference internal" href="#built-in-examples">Built-In Examples</a></li>
+</ul></li>
+<li><a class="reference internal" href="petri-nets.html">Petri Net</a></li>
+<li><a class="reference internal" href="fsm.html">FSM Diagram</a></li>
+<li><a class="reference internal" href="markov-chains.html">MC Diagram</a></li>
+</ul></li>
+</ul>
+<p class="caption"><span class="caption-text">More</span></p>
+<ul>
+<li><a class="reference internal" href="../../../index.html">OpenPonk Home</a></li>
+<li><a class="reference internal" href="../../../docs/dev/index.html">Developer Docs</a></li>
+<li><a class="reference internal" href="../../../index.html#download">Download</a></li>
+</ul>
+          </div>
+        </div>
+      </nav>
+      <div class="wy-nav-content-wrap">
+        <header class="wy-nav-top" aria-label="Mobile navigation">
+          <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <a class="brand-title" href="../../../index.html">OpenPonk Docs</a>
+          <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+            <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+          </button>
+        </header>
+        <div class="wy-nav-content">
+          <div class="rst-content">
+            <nav class="docs-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">OpenPonk</a></li><li><a href="../index.html">User Guide</a></li><li><a href="index.html">Modeling Notations</a></li><li aria-current="page">DEMO Diagram</li></ol></nav>
+            <main class="document docs-content" itemscope="itemscope" itemtype="https://schema.org/Article">
+              <div itemprop="articleBody">
+                <h1 id="demo-diagram">DEMO Diagram</h1>
+<p>The <strong>DEMO Diagram</strong> (Design &amp; Engineering Methodology for Organizations — Organization Construction Diagram) models enterprise actor roles, transactions, facts banks, links, and the organizational scope of interest.</p>
+<figure class="doc-figure"><span class="themed-img"><img class="img-light" src="../images/notation-demo.png" alt="DEMO Diagram Procurement Process example" width="608" height="304" loading="lazy"><img class="img-dark" src="../images/notation-demo-dark-canvas.png" alt="" aria-hidden="true" width="608" height="304" loading="lazy"></span></figure>
+<h2 id="palette-and-key-elements">Palette and Key Elements<a class="headerlink" href="#palette-and-key-elements" title="Permalink to this headline">¶</a></h2>
+<div class="wy-table-responsive"><table class="docutils">
+<thead><tr><th>Group</th><th>Palette Tools</th><th>Key Properties</th></tr></thead>
+<tbody>
+<tr><td><strong>Actors</strong></td><td><strong>Internal Actor</strong>, <strong>Composite Actor</strong></td><td><strong>ID</strong> (for example, <code>A1</code>, <code>CA1</code>) and <strong>Name</strong> (role label such as <code>buyer</code>).</td></tr>
+<tr><td><strong>Transactions</strong></td><td><strong>Transaction</strong>, <strong>Composite Transaction</strong>, <strong>Multiple Transaction</strong>, <strong>Multiple Composite Transaction</strong></td><td><strong>ID</strong> (for example, <code>T1</code>), <strong>Type</strong> (<code>Ontological</code>, <code>Informational</code>, <code>Documental</code>, <code>Material</code>), and <strong>Product Kind</strong>.</td></tr>
+<tr><td><strong>Facts</strong></td><td><strong>Facts</strong></td><td><strong>ID</strong> and <strong>Name</strong> for shared production fact banks.</td></tr>
+<tr><td><strong>Links</strong></td><td><strong>Initiator Link</strong>, <strong>Executor Link</strong>, <strong>Access Link</strong>, <strong>Waiting Link</strong></td><td>Connect actors, transactions, and facts to define who initiates, executes, inspects, or waits on each transaction.</td></tr>
+<tr><td><strong>Boundary</strong></td><td><strong>Scope of interest</strong></td><td><strong>Name</strong>; encloses the internal actors and transactions belonging to the organization under study.</td></tr>
+</tbody>
+</table></div>
+<h2 id="modeling-tips">Modeling Tips<a class="headerlink" href="#modeling-tips" title="Permalink to this headline">¶</a></h2>
+<ul><li>Place internal actors and transactions inside a <strong>Scope of interest</strong> frame, and keep external <strong>Composite Actor</strong> roles outside the frame.</li><li>Use <strong>Initiator Link</strong> and <strong>Executor Link</strong> to distinguish the actor role that requests a transaction from the actor role responsible for completing it (marked with the filled diamond).</li><li>Use <strong>Working with Diagrams</strong> tools (waypoints, drag snapping, colors, <strong>Show/Hide Elements</strong>, and PNG/SVG/PDF export) to keep large construction diagrams clear; see <a class="reference internal" href="../working-with-diagrams.html">Working with Diagrams</a> and <a class="reference internal" href="../saving-and-exporting.html">Saving and Exporting</a>.</li></ul>
+<h2 id="built-in-examples">Built-In Examples<a class="headerlink" href="#built-in-examples" title="Permalink to this headline">¶</a></h2>
+<p>Open an example directly inside OpenPonk, or select <strong>DEMO Diagram</strong> under <strong>Quick Start</strong> in <strong>OpenPonk Project Browser</strong>:</p>
+<ul><li><span class="op-app-action" title="Available in OpenPonk: Quick Start → Car Rental">Open Car Rental</span> — Complete car-rental organization with internal and composite actors, transactions, facts, and links.</li><li><span class="op-app-action" title="Available in OpenPonk: Quick Start → Procurement Process">Open Procurement Process</span> — Compact purchasing department scope with buyer, warehouse clerk, supplier, and multiple/composite transactions.</li></ul>
+              </div>
+            </main>
+            <nav class="docs-pager" aria-label="Page navigation"><a class="pager-link pager-prev" href="erd.html" rel="prev">← ER Diagram</a><a class="pager-link pager-next" href="petri-nets.html" rel="next">Petri Net →</a></nav>
+            <footer>
+              <hr>
+              <div role="contentinfo">
+                <p>&copy; 2014&ndash;present Faculty of Information Technology, Czech Technical University in Prague</p>
+              </div>
+              <p>
+                Theme based on <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank" rel="noopener">sphinx_rtd_theme</a> by <a href="https://readthedocs.org" target="_blank" rel="noopener">Read the Docs</a>.
+                <span class="footer-analytics-sep" aria-hidden="true">&middot;</span>
+                <button type="button" id="analytics-settings-btn" class="footer-link-btn">Analytics settings</button>
+              </p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="analytics-consent" class="consent-bar" role="region" aria-label="Analytics consent" hidden>
+      <div class="consent-inner">
+        <p class="consent-text">
+          We use Google Analytics to measure anonymous usage statistics for academic reporting (ELIXIR CZ). No tracking is loaded unless you accept.
+        </p>
+        <div class="consent-actions">
+          <button type="button" id="consent-accept" class="consent-btn consent-btn-accept">Accept</button>
+          <button type="button" id="consent-decline" class="consent-btn consent-btn-decline">Decline</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

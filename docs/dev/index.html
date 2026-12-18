@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Developer Documentation &mdash; OpenPonk</title>
+    <meta name="description" content="Architecture, repository catalog, contributing guide, and build pipelines for OpenPonk contributors and researchers.">
+    <link rel="canonical" href="https://openponk.org/docs/dev/">
+    <meta property="og:title" content="Developer Documentation — OpenPonk">
+    <meta property="og:description" content="Architecture, repository catalog, contributing guide, and build pipelines for OpenPonk contributors and researchers.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openponk.org/docs/dev/">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link href="../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+    <link href="../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+    <link href="../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+    <meta content="#2980b9" name="theme-color">
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("openponk-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <link href="../../lib/style.css" rel="stylesheet" type="text/css">
+    <link href="../../lib/docs.css" rel="stylesheet" type="text/css">
+    <script defer src="../../lib/site.js"></script>
+  </head>
+  <body class="wy-body-for-nav docs-page">
+    <div class="wy-grid-for-nav">
+      <div class="wy-body-mask" aria-hidden="true"></div>
+      <nav class="wy-nav-side" aria-label="Developer Documentation navigation">
+        <div class="wy-side-scroll">
+          <div class="wy-side-nav-search">
+            <a class="brand-link" href="../../index.html">
+              <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg>
+              <span>OpenPonk</span>
+            </a>
+            <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+              <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+              <svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+            </button>
+          </div>
+          <div class="wy-menu wy-menu-vertical" data-toc-mode="static">
+            <p class="caption"><span class="caption-text">Documentation</span></p>
+            <ul>
+              <li><a class="reference internal" href="../user/index.html">User Guide</a></li>
+              <li><a class="reference internal" href="../user/notations/index.html">Modeling Notations</a></li>
+              <li class="current"><a class="reference internal" href="index.html" aria-current="page">Developer Docs</a></li>
+            </ul>
+            <p class="caption"><span class="caption-text">More</span></p>
+            <ul>
+              <li><a class="reference internal" href="../../index.html">OpenPonk Home</a></li>
+              <li><a class="reference internal" href="../../index.html#direct-installation">Direct Installation</a></li>
+              <li><a class="reference external" href="https://github.com/OpenPonk" target="_blank" rel="noopener">GitHub Organization</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="wy-nav-content-wrap">
+        <header class="wy-nav-top" aria-label="Mobile navigation">
+          <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <a class="brand-title" href="../../index.html">OpenPonk Docs</a>
+          <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+            <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+            <svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+          </button>
+        </header>
+        <div class="wy-nav-content">
+          <div class="rst-content">
+            <nav class="docs-breadcrumbs" aria-label="Breadcrumb">
+              <ol>
+                <li><a href="../../index.html">OpenPonk</a></li>
+                <li aria-current="page">Developer Docs</li>
+              </ol>
+            </nav>
+            <main class="document docs-content">
+              <h1>Developer Documentation</h1>
+              <p>OpenPonk is maintained on GitHub under the <a class="reference external" href="https://github.com/OpenPonk" target="_blank" rel="noopener">OpenPonk organization</a>. Core architecture and contributor guides are published directly from <code>OpenPonk/.github</code>.</p>
+
+              <h2>Getting Started</h2>
+              <ul>
+                <li><strong>Supported Pharo version &amp; Metacello installation:</strong> <a class="reference internal" href="../../index.html#direct-installation">Direct Installation &amp; Development</a></li>
+                <li><strong>Organization overview:</strong> <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/profile/README.md" target="_blank" rel="noopener">OpenPonk/.github README</a></li>
+                <li><strong>Contributing guide:</strong> <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a></li>
+              </ul>
+
+              <h2>Architecture &amp; Repositories</h2>
+              <ul>
+                <li><strong>Core runtime architecture &amp; component layers:</strong> <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/profile/architecture_core.md" target="_blank" rel="noopener">architecture_core.md</a></li>
+                <li><strong>Complete repository, package &amp; dependency catalog:</strong> <a class="reference external" href="https://github.com/OpenPonk/.github/blob/main/profile/repository_catalog.md" target="_blank" rel="noopener">repository_catalog.md</a></li>
+                <li><strong>OntoUML 1.0 Profile specification:</strong> <a class="reference internal" href="../../OntoUML/1.0/index.html">openponk.org/OntoUML/1.0/</a></li>
+              </ul>
+
+              <h2>Tooling &amp; Documentation Pipelines</h2>
+              <ul>
+                <li><strong>Hi-DPI SVG icon pipeline &amp; style guide:</strong> <a class="reference external" href="https://github.com/OpenPonk/openponk/blob/master/scripts/icons/README.md" target="_blank" rel="noopener">openponk/scripts/icons/README.md</a></li>
+                <li><strong>User Guide static HTML generator:</strong> <a class="reference external" href="https://github.com/OpenPonk/openponk/blob/master/scripts/docs/README.md" target="_blank" rel="noopener">openponk/scripts/docs/README.md</a></li>
+                <li><strong>Single-source User Guide Markdown:</strong> <a class="reference external" href="https://github.com/OpenPonk/openponk/tree/master/docs/user-guide" target="_blank" rel="noopener">openponk/docs/user-guide/</a> (plus <code>docs/user-guide/</code> inside each notation plugin repository)</li>
+              </ul>
+            </main>
+            <footer>
+              <hr>
+              <div role="contentinfo">
+                <p>&copy; 2014&ndash;present Faculty of Information Technology, Czech Technical University in Prague</p>
+              </div>
+              <p>
+                Theme based on <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank" rel="noopener">sphinx_rtd_theme</a> by <a href="https://readthedocs.org" target="_blank" rel="noopener">Read the Docs</a>.
+                <span class="footer-analytics-sep" aria-hidden="true">&middot;</span>
+                <button type="button" id="analytics-settings-btn" class="footer-link-btn">Analytics settings</button>
+              </p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="analytics-consent" class="consent-bar" role="region" aria-label="Analytics consent" hidden>
+      <div class="consent-inner">
+        <p class="consent-text">
+          We use Google Analytics to measure anonymous usage statistics for academic reporting (ELIXIR CZ). No tracking is loaded unless you accept.
+        </p>
+        <div class="consent-actions">
+          <button type="button" id="consent-accept" class="consent-btn consent-btn-accept">Accept</button>
+          <button type="button" id="consent-decline" class="consent-btn consent-btn-decline">Decline</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

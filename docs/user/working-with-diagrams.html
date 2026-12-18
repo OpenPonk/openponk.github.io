@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Working with Diagrams — OpenPonk User Guide</title>
+    <meta name="description" content="OpenPonk User Guide: Working with Diagrams.">
+    <link rel="canonical" href="https://openponk.org/docs/user/working-with-diagrams.html">
+    <meta property="og:title" content="Working with Diagrams — OpenPonk User Guide">
+    <meta property="og:description" content="OpenPonk User Guide: Working with Diagrams.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://openponk.org/docs/user/working-with-diagrams.html">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link href="../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+    <link href="../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+    <link href="../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+    <meta content="#2980b9" name="theme-color">
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("openponk-theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <link href="../../lib/style.css" rel="stylesheet" type="text/css">
+    <link href="../../lib/docs.css" rel="stylesheet" type="text/css">
+    <script defer src="../../lib/site.js"></script>
+    <script defer src="search-index.js"></script>
+    <script defer src="../../lib/docs-search.js"></script>
+  </head>
+  <body class="wy-body-for-nav docs-page">
+    <div class="wy-grid-for-nav">
+      <div class="wy-body-mask" aria-hidden="true"></div>
+      <nav class="wy-nav-side" aria-label="User Guide navigation">
+        <div class="wy-side-scroll">
+          <div class="wy-side-nav-search wy-side-nav-search-docs">
+            <div class="wy-side-brand-row">
+              <a class="brand-link" href="../../index.html">
+                <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg>
+                <span>OpenPonk</span>
+              </a>
+              <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+                <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+              </button>
+            </div>
+            <div class="docs-search" role="search">
+              <label class="sr-only" for="docs-search-input">Search user guide</label>
+              <input id="docs-search-input" class="docs-search-input" type="search" placeholder="Search docs…" autocomplete="off" data-docs-root="">
+              <div id="docs-search-results" class="docs-search-results" hidden></div>
+            </div>
+          </div>
+          <div class="wy-menu wy-menu-vertical" data-toc-mode="static">
+            <p class="caption"><span class="caption-text">User Guide</span></p>
+<ul>
+<li><a class="reference internal" href="index.html">Getting Started</a></li>
+<li><a class="reference internal" href="projects-models-diagrams.html">Projects, Models, and Diagrams</a></li>
+<li><a class="reference internal" href="saving-and-exporting.html">Saving and Exporting</a></li>
+<li class="current"><a class="reference internal" href="working-with-diagrams.html" aria-current="page">Working with Diagrams</a>
+<ul class="page-toc">
+<li><a class="reference internal" href="#adding-elements-from-the-palette">Adding Elements from the Palette</a></li>
+<li><a class="reference internal" href="#quick-create-adornments">Quick-Create Adornments</a></li>
+<li><a class="reference internal" href="#selecting-elements">Selecting Elements</a></li>
+<li><a class="reference internal" href="#panning-and-zooming">Panning and Zooming</a></li>
+<li><a class="reference internal" href="#moving-drag-snapping-and-resizing">Moving, Drag Snapping, and Resizing</a></li>
+<li><a class="reference internal" href="#routing-connections-waypoints">Routing Connections (Waypoints)</a></li>
+<li><a class="reference internal" href="#coloring-elements">Coloring Elements</a></li>
+<li><a class="reference internal" href="#editing-properties-and-renaming">Editing Properties and Renaming</a></li>
+<li><a class="reference internal" href="#undo-and-redo">Undo and Redo</a></li>
+<li><a class="reference internal" href="#automatic-layouts">Automatic Layouts</a></li>
+</ul></li>
+<li><a class="reference internal" href="shortcuts.html">Keyboard and Mouse Shortcuts</a></li>
+<li><a class="reference internal" href="settings.html">Settings and Appearance</a></li>
+<li><a class="reference internal" href="troubleshooting.html">Troubleshooting</a></li>
+<li><a class="reference internal" href="notations/index.html">Modeling Notations</a>
+<ul>
+<li><a class="reference internal" href="notations/uml-class.html">UML Class Editor</a></li>
+<li><a class="reference internal" href="notations/ontouml.html">OntoUML UFO-A</a></li>
+<li><a class="reference internal" href="notations/bpmn.html">BPMN</a></li>
+<li><a class="reference internal" href="notations/borm.html">Borm OR Diagram</a></li>
+<li><a class="reference internal" href="notations/erd.html">ER Diagram</a></li>
+<li><a class="reference internal" href="notations/demo.html">DEMO Diagram</a></li>
+<li><a class="reference internal" href="notations/petri-nets.html">Petri Net</a></li>
+<li><a class="reference internal" href="notations/fsm.html">FSM Diagram</a></li>
+<li><a class="reference internal" href="notations/markov-chains.html">MC Diagram</a></li>
+</ul></li>
+</ul>
+<p class="caption"><span class="caption-text">More</span></p>
+<ul>
+<li><a class="reference internal" href="../../index.html">OpenPonk Home</a></li>
+<li><a class="reference internal" href="../../docs/dev/index.html">Developer Docs</a></li>
+<li><a class="reference internal" href="../../index.html#download">Download</a></li>
+</ul>
+          </div>
+        </div>
+      </nav>
+      <div class="wy-nav-content-wrap">
+        <header class="wy-nav-top" aria-label="Mobile navigation">
+          <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <a class="brand-title" href="../../index.html">OpenPonk Docs</a>
+          <button type="button" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
+            <svg class="svg-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg><svg class="svg-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-2a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H3a1 1 0 1 1 0-2h2a1 1 0 0 1 1 1zm12.36-6.36a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 0 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zM8.46 15.54a1 1 0 0 1 0 1.41l-1.41 1.41a1 1 0 1 1-1.41-1.41l1.41-1.41a1 1 0 0 1 1.41 0zm9.9 2.82a1 1 0 0 1-1.41 0l-1.41-1.41a1 1 0 0 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41zM8.46 8.46a1 1 0 0 1-1.41 0L5.64 7.05a1 1 0 1 1 1.41-1.41l1.41 1.41a1 1 0 0 1 0 1.41z"/></svg>
+          </button>
+        </header>
+        <div class="wy-nav-content">
+          <div class="rst-content">
+            <nav class="docs-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">OpenPonk</a></li><li><a href="index.html">User Guide</a></li><li aria-current="page">Working with Diagrams</li></ol></nav>
+            <main class="document docs-content" itemscope="itemscope" itemtype="https://schema.org/Article">
+              <div itemprop="articleBody">
+                <h1 id="working-with-diagrams">Working with Diagrams</h1>
+<p>This chapter covers everyday diagram editing tools shared across all OpenPonk notations.</p>
+<h2 id="adding-elements-from-the-palette">Adding Elements from the Palette<a class="headerlink" href="#adding-elements-from-the-palette" title="Permalink to this headline">¶</a></h2>
+<p>The <strong>Palette</strong> sits on the left or right side of the canvas (you can change the side in <a class="reference internal" href="settings.html">Settings and Appearance</a>).</p>
+<ol><li>Click a <strong>node tool</strong> in the palette and left-click on the canvas (or inside a valid container element) to place it.</li><li>Click a <strong>connection tool</strong> in the palette, left-click the source element, and then left-click the target element.</li><li>Press <code>Esc</code> (or click <strong>Select</strong> at the top of the palette) to return to normal selection mode.</li></ol>
+<h3 id="notes-and-boundaries">Notes and Boundaries<a class="headerlink" href="#notes-and-boundaries" title="Permalink to this headline">¶</a></h3>
+<p>Every diagram palette includes two diagram-only tools:</p>
+<ul><li><strong>Note:</strong> Adds a text comment box on the diagram.</li><li><strong>Boundary:</strong> Adds a visual grouping rectangle around elements.</li></ul>
+<p>Notes and boundaries belong only to the current diagram and do not alter your underlying domain model.</p>
+<h2 id="quick-create-adornments">Quick-Create Adornments<a class="headerlink" href="#quick-create-adornments" title="Permalink to this headline">¶</a></h2>
+<p>In supported notations (such as UML Class Editor, OntoUML UFO-A, ER Diagram, FSM, and Markov Chains), selecting a node displays small icon buttons (<strong>adornments</strong>) next to its border. Click an adornment to quickly create a related element or connection without moving back to the palette.</p>
+<figure class="doc-figure"><span class="themed-img"><img class="img-light" src="images/quick-create-adornments.png" alt="Selected class showing quick-create adornments next to its right border" width="424" height="222" loading="lazy"><img class="img-dark" src="images/quick-create-adornments-dark-canvas.png" alt="" aria-hidden="true" width="424" height="222" loading="lazy"></span></figure>
+<h2 id="selecting-elements">Selecting Elements<a class="headerlink" href="#selecting-elements" title="Permalink to this headline">¶</a></h2>
+<ul><li><strong>Select one element:</strong> Left-click it.</li><li><strong>Select or deselect multiple elements:</strong> Hold <code>Ctrl</code> (<code>Cmd</code> on macOS) and left-click each element.</li><li><strong>Box (marquee) select:</strong> Left-drag on empty canvas space to draw a rectangle around all elements you want to select.</li><li><strong>Clear selection:</strong> Left-click empty canvas space.</li></ul>
+<h2 id="panning-and-zooming">Panning and Zooming<a class="headerlink" href="#panning-and-zooming" title="Permalink to this headline">¶</a></h2>
+<h3 id="panning-moving-around-the-canvas">Panning (Moving Around the Canvas)<a class="headerlink" href="#panning-moving-around-the-canvas" title="Permalink to this headline">¶</a></h3>
+<ul><li><strong>Right-drag</strong> anywhere on the canvas.</li><li>Press the <strong>Arrow keys</strong> (hold <code>Shift + Arrow</code> to scroll 4× faster).</li><li>Drag the canvas scrollbars.</li></ul>
+<h3 id="zooming">Zooming<a class="headerlink" href="#zooming" title="Permalink to this headline">¶</a></h3>
+<ul><li>Scroll the <strong>mouse wheel</strong> up to zoom in or down to zoom out.</li><li>Press <code>+</code> or <code>-</code> on the main keyboard or numeric keypad.</li><li>Use the <strong>Zoom bar</strong> at the bottom of the canvas:<ul><li><strong><code>-</code></strong>: Zoom out.</li><li><strong><code>100%</code></strong>: Reset zoom to 100%.</li><li><strong><code>+</code></strong>: Zoom in.</li><li><strong>Zoom to Fit</strong>: Scale and center the view so all diagram elements fit inside the canvas.</li></ul></li></ul>
+<h2 id="moving-drag-snapping-and-resizing">Moving, Drag Snapping, and Resizing<a class="headerlink" href="#moving-drag-snapping-and-resizing" title="Permalink to this headline">¶</a></h2>
+<ul><li><strong>Move:</strong> Drag a selected element. When multiple elements are selected, dragging any of them moves the entire selection together.</li><li><strong>Drag snapping:</strong> While dragging, elements automatically snap to align horizontally or vertically with nearby elements.<ul><li>Hold <code>Alt</code> while dragging to turn snapping off temporarily.</li><li>To change snapping tolerance or turn snapping off permanently, edit <strong>Shapes checked for drag snapping</strong> (<code>0</code> disables snapping) and <strong>Margin for drag snapping</strong> in <a class="reference internal" href="settings.html">Settings and Appearance</a>.</li></ul></li><li><strong>Resize:</strong> Select a resizable element and drag its border or corner handles.</li></ul>
+<h2 id="routing-connections-waypoints">Routing Connections (Waypoints)<a class="headerlink" href="#routing-connections-waypoints" title="Permalink to this headline">¶</a></h2>
+<p>Select any connection line to reveal its routing handles:</p>
+<figure class="doc-figure"><span class="themed-img"><img class="img-light" src="images/diagram-editing.png" alt="Selected connection showing midpoint handle, waypoint handle, and automatic border attach point" width="600" height="260" loading="lazy"><img class="img-dark" src="images/diagram-editing-dark-canvas.png" alt="" aria-hidden="true" width="600" height="260" loading="lazy"></span></figure>
+<ul><li><strong>Add a bend point (waypoint):</strong> Click or drag a small <strong>midpoint handle</strong> on a line segment.</li><li><strong>Move a bend point:</strong> Drag an existing waypoint handle to reshape the path.</li><li><strong>Remove a bend point:</strong> Either drag the waypoint nearly onto the straight line between its two neighboring points, or <strong>right-click</strong> the waypoint handle and click <strong>Remove point</strong>.</li><li><strong>Straighten the entire connection:</strong> Right-click any waypoint handle and click <strong>Straighten line</strong>.</li><li><strong>Border attachment:</strong> Where a line meets an element&#39;s border is calculated automatically toward the nearest waypoint (or toward the opposite element when there are no waypoints). Add or move a waypoint to change which side of an element the line attaches to.</li></ul>
+<h2 id="coloring-elements">Coloring Elements<a class="headerlink" href="#coloring-elements" title="Permalink to this headline">¶</a></h2>
+<p>Right-click one or more selected elements to customize visual colors:</p>
+<ul><li><strong>Fill color</strong></li><li><strong>Stroke color</strong></li><li><strong>Font color</strong></li></ul>
+<p>Choose a color from the menu or pick <strong>Default</strong> to restore the active theme color.</p>
+<h2 id="editing-properties-and-renaming">Editing Properties and Renaming<a class="headerlink" href="#editing-properties-and-renaming" title="Permalink to this headline">¶</a></h2>
+<ul><li>Select any element to view and edit its fields in the <strong>Properties</strong> panel on the right.</li><li>Press <code>F2</code> (or right-click → <strong>Rename</strong>) to jump straight into the element&#39;s name field in <strong>Properties</strong> with the current text selected.</li></ul>
+<h2 id="undo-and-redo">Undo and Redo<a class="headerlink" href="#undo-and-redo" title="Permalink to this headline">¶</a></h2>
+<p>Undo and Redo track edits across the <strong>entire open project</strong> (all models and diagrams):</p>
+<ul><li>Click <strong>Undo</strong> (<code>Ctrl+Z</code> / <code>Cmd+Z</code>) or <strong>Redo</strong> (<code>Ctrl+Y</code> or <code>Ctrl+Shift+Z</code>; <code>Cmd+Y</code> / <code>Cmd+Shift+Z</code> on macOS) in the top toolbar.</li><li>Click the small <strong>down-arrow</strong> next to <strong>Undo</strong> or <strong>Redo</strong> to open <strong>Undo history</strong> or <strong>Redo history</strong> and undo or redo several steps in one click.</li></ul>
+<h2 id="automatic-layouts">Automatic Layouts<a class="headerlink" href="#automatic-layouts" title="Permalink to this headline">¶</a></h2>
+<p>To arrange elements automatically, open <strong>Diagram → Layout</strong> and choose a layout:</p>
+<figure class="doc-figure"><span class="themed-img"><img class="img-light" src="images/menu-layout.png" alt="Diagram Layout submenu with Hierarchical highlighted" width="552" height="152" loading="lazy"><img class="img-dark" src="images/menu-layout-dark.png" alt="" aria-hidden="true" width="549" height="148" loading="lazy"></span></figure>
+<ul><li><strong>Hierarchical:</strong> Layered top-to-bottom layout well suited for directed flows and inheritance trees.</li><li><strong>Tree:</strong> Standard tree layout.</li><li><strong>Dominance Tree:</strong> Dominance-based hierarchy layout.</li><li><strong>Grid:</strong> Compact grid arrangement.</li><li><strong>Notation-specific layouts:</strong> Notations such as BPMN and BORM add specialized layout commands to this menu.</li></ul>
+<p>Every automatic layout is a single undoable step, so press <code>Ctrl+Z</code> (<code>Cmd+Z</code>) if you prefer your previous positions.</p>
+              </div>
+            </main>
+            <nav class="docs-pager" aria-label="Page navigation"><a class="pager-link pager-prev" href="saving-and-exporting.html" rel="prev">← Saving and Exporting</a><a class="pager-link pager-next" href="shortcuts.html" rel="next">Keyboard and Mouse Shortcuts →</a></nav>
+            <footer>
+              <hr>
+              <div role="contentinfo">
+                <p>&copy; 2014&ndash;present Faculty of Information Technology, Czech Technical University in Prague</p>
+              </div>
+              <p>
+                Theme based on <a href="https://github.com/rtfd/sphinx_rtd_theme" target="_blank" rel="noopener">sphinx_rtd_theme</a> by <a href="https://readthedocs.org" target="_blank" rel="noopener">Read the Docs</a>.
+                <span class="footer-analytics-sep" aria-hidden="true">&middot;</span>
+                <button type="button" id="analytics-settings-btn" class="footer-link-btn">Analytics settings</button>
+              </p>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="analytics-consent" class="consent-bar" role="region" aria-label="Analytics consent" hidden>
+      <div class="consent-inner">
+        <p class="consent-text">
+          We use Google Analytics to measure anonymous usage statistics for academic reporting (ELIXIR CZ). No tracking is loaded unless you accept.
+        </p>
+        <div class="consent-actions">
+          <button type="button" id="consent-accept" class="consent-btn consent-btn-accept">Accept</button>
+          <button type="button" id="consent-decline" class="consent-btn consent-btn-decline">Decline</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

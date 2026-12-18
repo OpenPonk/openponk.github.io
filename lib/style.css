@@ -390,6 +390,20 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
 }
 
 /* Sidebar menu */
+.wy-menu-vertical p.caption {
+  margin: 0.9em 0 0.25em;
+  padding: 0 1.618em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #55a5d9;
+}
+
+.wy-menu-vertical p.caption:first-child {
+  margin-top: 0.35em;
+}
+
 .wy-menu-vertical ul {
   margin: 0;
   padding: 0;
@@ -560,27 +574,41 @@ h2:hover .headerlink,
   margin-bottom: 18px;
 }
 
+.showcase-figure img {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
 .op-logo {
   margin: 4px 0 18px;
 }
 
-.op-logo .logo-dark {
+.op-logo .logo-dark,
+.themed-img .img-dark {
   display: none;
 }
 
-html[data-theme="dark"] .op-logo .logo-light {
+.themed-img {
+  display: block;
+}
+
+html[data-theme="dark"] .op-logo .logo-light,
+html[data-theme="dark"] .themed-img .img-light {
   display: none;
 }
 
-html[data-theme="dark"] .op-logo .logo-dark {
+html[data-theme="dark"] .op-logo .logo-dark,
+html[data-theme="dark"] .themed-img .img-dark {
   display: block;
 }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-theme]) .op-logo .logo-light {
+  html:not([data-theme]) .op-logo .logo-light,
+  html:not([data-theme]) .themed-img .img-light {
     display: none;
   }
-  html:not([data-theme]) .op-logo .logo-dark {
+  html:not([data-theme]) .op-logo .logo-dark,
+  html:not([data-theme]) .themed-img .img-dark {
     display: block;
   }
 }
@@ -657,7 +685,8 @@ table.docutils tbody tr:last-child td {
   color: var(--accent-color);
 }
 
-.highlight-smalltalk {
+.highlight-smalltalk,
+.highlight-code {
   position: relative;
   border: 1px solid var(--border-color);
   border-radius: 4px;
@@ -665,11 +694,13 @@ table.docutils tbody tr:last-child td {
   background: var(--code-bg);
 }
 
-.highlight-smalltalk .highlight {
+.highlight-smalltalk .highlight,
+.highlight-code .highlight {
   background: transparent;
 }
 
-.highlight-smalltalk pre {
+.highlight-smalltalk pre,
+.highlight-code pre {
   margin: 0;
   padding: 14px 68px 14px 14px;
   overflow-x: auto;
@@ -677,6 +708,14 @@ table.docutils tbody tr:last-child td {
   font-size: 0.85rem;
   line-height: 1.45;
   color: var(--code-text);
+}
+
+.highlight-code pre code {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: inherit;
 }
 
 .highlight .nc { color: var(--code-nc); font-weight: 700; }
